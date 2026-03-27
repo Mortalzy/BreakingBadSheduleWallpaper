@@ -1,0 +1,29 @@
+{
+  "checkEverySeconds": 60,
+  "schedule": [
+    {
+      "name": "morning",
+      "from": "06:00",
+      "to": "11:59",
+      "file": "images/morning.jpg"
+    },
+    {
+      "name": "day",
+      "from": "12:00",
+      "to": "17:59",
+      "file": "images/day.jpg"
+    },
+    {
+      "name": "evening",
+      "from": "18:00",
+      "to": "22:59",
+      "file": "images/evening.jpg"
+    },
+    {
+      "name": "night",
+      "from": "23:00",
+      "to": "05:59",
+      "file": "images/night.jpg"
+    }
+  ]
+}

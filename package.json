@@ -1,0 +1,13 @@
+{
+  "name": "wallpaper-scheduler",
+  "version": "1.0.0",
+  "description": "Automatic wallpaper changer by time for Windows",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "wallpaper": "^5.0.0"
+  }
+}

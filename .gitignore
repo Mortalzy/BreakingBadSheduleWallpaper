@@ -1,0 +1,7 @@
+node_modules/
+app.log
+status.txt
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
